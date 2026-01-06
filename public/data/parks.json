@@ -1,0 +1,18 @@
+[
+  {
+    "id": "p1",
+    "name": "Parkir Alun-Alun",
+    "lat": -6.914744,
+    "lng": 107.60981,
+
+    "pricing": {
+      "motor": { "type": "PER_HOUR", "rate": 2000 },
+      "car": { "type": "PER_HOUR", "rate": 5000 }
+    },
+
+    "motor": { "capacity": 120, "available": 60 },
+    "car": { "capacity": 40, "available": 15 },
+
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]
